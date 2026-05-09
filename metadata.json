@@ -1,0 +1,7 @@
+{
+  "name": "Sangwari (Mobile)",
+  "description": "A friendly Chhattisgarhi AI companion with chat, voice interface, and history management.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
